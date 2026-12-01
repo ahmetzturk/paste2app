@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paste2App Privacy Policy / Gizlilik Politikası</title>
+<meta name="description" content="Privacy policy of the Paste2App Android app. Paste2App Android uygulamasının gizlilik politikası.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1f23;
+    --muted: #5d636e;
+    --line: #e3e6eb;
+    --accent: #1a73e8;
+    --card: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --fg: #e7e9ec;
+      --muted: #a2a8b3;
+      --line: #2c3036;
+      --accent: #8ab4f8;
+      --card: #1b1e22;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  header.top {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    align-items: center; justify-content: space-between;
+    border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 8px;
+  }
+  .brand { font-weight: 700; font-size: 1.1rem; }
+  nav.lang { display: flex; gap: 6px; }
+  nav.lang a {
+    display: inline-block; padding: 6px 14px; border: 1px solid var(--line);
+    border-radius: 999px; color: var(--fg); text-decoration: none; font-size: .9rem;
+  }
+  nav.lang a[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 24px 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); font-size: .95rem; margin: 0 0 16px; }
+  .meta div { margin: 2px 0; }
+  .lead { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: .95rem; }
+  td { border-bottom: 1px solid var(--line); padding: 8px 4px; vertical-align: top; }
+  td:last-child { font-weight: 600; text-align: right; white-space: nowrap; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  section.policy + section.policy { border-top: 2px solid var(--line); margin-top: 48px; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+  /* With JS, only the chosen language is shown. Without JS, both are shown. */
+  .js section.policy { display: none; }
+  .js section.policy.active { display: block; border-top: 0; margin-top: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <span class="brand">Paste2App</span>
+    <nav class="lang" aria-label="Language / Dil">
+      <a href="#en" data-lang="en" hreflang="en">English</a>
+      <a href="#tr" data-lang="tr" hreflang="tr">Türkçe</a>
+    </nav>
+  </header>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <section class="policy" id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <div><strong>Effective date:</strong> December 1, 2026</div>
+      <div><strong>App:</strong> Paste2App (package <code>com.pocketbuild.htmltoapk</code>)</div>
+      <div><strong>Developer:</strong> Pocketbuild</div>
+      <div><strong>Contact:</strong> <a href="mailto:ozturk_123@outlook.com">ozturk_123@outlook.com</a></div>
+    </div>
+    <p class="lead">This policy explains how Paste2App (the "app") handles information. The short version: <strong>we do not collect, store, sell or share any personal data.</strong> The app has no servers, no accounts, no analytics and no ads. Everything you do in the app happens on your device. Optional purchases are processed by Google Play (see section 5).</p>
+
+    <h2>1. Summary</h2>
+    <table>
+      <tr><td>Personal data collected by us</td><td>None</td></tr>
+      <tr><td>Data shared with third parties by us</td><td>None</td></tr>
+      <tr><td>Account or login</td><td>None</td></tr>
+      <tr><td>Ads</td><td>None</td></tr>
+      <tr><td>Analytics or crash-reporting SDKs</td><td>None</td></tr>
+      <tr><td>Where your files are processed</td><td>Only on your device</td></tr>
+      <tr><td>Payments</td><td>Processed by Google Play</td></tr>
+    </table>
+
+    <h2>2. What the app does with your files</h2>
+    <p>To build an APK, you choose a source: an HTML file, a folder, a ZIP archive or a website address. You may also pick an icon from your photos and enter settings such as the app name, package name and version.</p>
+    <ul>
+      <li>Files are opened through the Android system file picker (Storage Access Framework), and the icon through the Android photo picker. The app only gets access to the items you select — it cannot browse the rest of your storage or photo library.</li>
+      <li>The selected content is read, packaged and signed <strong>on your device</strong>. It is never uploaded to us or to anyone else.</li>
+      <li>Your build settings and recent projects may be saved in the app's private storage on your device so you don't have to re-enter them.</li>
+      <li><strong>Website mode:</strong> the app only stores the address you enter inside the generated app. The builder does not visit, download or analyze that website.</li>
+    </ul>
+
+    <h2>3. Signing keys</h2>
+    <p>The app creates or imports a signing key (keystore) to sign the APKs you build. The key and its password are stored in the app's private storage on your device. They are never sent to us. If you export a backup, it is saved to the location you choose; keeping that backup safe is your responsibility.</p>
+    <p>Uninstalling the app or clearing its data deletes the stored key. Without a backup, you will not be able to update apps you signed with it.</p>
+
+    <h2>4. Permissions</h2>
+    <ul>
+      <li><strong>Install unknown apps (REQUEST_INSTALL_PACKAGES):</strong> used only when you tap "Install", so Android can install the APK you just built. Android always asks you to confirm.</li>
+      <li><strong>No storage, photo, location, contacts, camera or microphone permissions</strong> are requested. File and photo access goes through the system pickers described above.</li>
+    </ul>
+
+    <h2>5. Google Play</h2>
+    <p>The app is distributed through Google Play. Installing the app, Google Play Billing and the Android package installer are operated by Google and governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Google may provide us with aggregated, non-identifying statistics (for example, install counts or crash rates) through the Google Play Console; we do not use these to identify you.</p>
+    <h3>In-app purchases and subscriptions</h3>
+    <p>Paste2App Pro (a monthly or yearly subscription, or a one-time lifetime purchase) and the optional "Buy the developer a coffee" tip are sold through Google Play Billing.</p>
+    <ul>
+      <li><strong>Google Play processes every payment.</strong> You enter your payment method in Google Play, and Google handles it under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>. We never see or store your card or other payment details.</li>
+      <li><strong>What the app receives:</strong> on your device, Google Play tells the app which products you own, whether they are active, and gives it a purchase token. The app uses this only to unlock Pro, to restore it after a reinstall, and to confirm (acknowledge) new purchases to Google Play.</li>
+      <li><strong>No server:</strong> we have no server, so your purchase status and token are not sent to us. The app caches your Pro status in its private storage on your device, so Pro keeps working offline, and checks it again with Google Play when it can.</li>
+      <li><strong>Canceling and refunds:</strong> subscriptions renew automatically until you cancel them in Google Play (Play Store → Payments &amp; subscriptions → Subscriptions). Refunds are requested through Google Play.</li>
+    </ul>
+    <p>We will update this policy before any change in how data is handled.</p>
+
+    <h2>6. Apps you build</h2>
+    <p>The apps you create are yours. You decide what they contain, who you share them with and what they do.</p>
+    <ul>
+      <li>Paste2App does <strong>not</strong> add ads, analytics, tracking or data collection code to the apps you build. The only addition is a small "Made with Paste2App" line on the generated app's splash screen, which Paste2App Pro users can turn off.</li>
+      <li>We do <strong>not</strong> receive any data from the apps you build or from the people who use them.</li>
+      <li>If your content (or a website you turn into an app) collects data, connects to online services or loads third-party code, <strong>you</strong> are responsible for that, including providing your own privacy policy where required. In website mode, the website's own privacy policy applies to what it does.</li>
+      <li>Please only package content you have the right to use.</li>
+    </ul>
+
+    <h2>7. Children</h2>
+    <p>The app is a general-purpose developer tool and is not directed at children. We do not knowingly collect personal data from anyone, including children under 13 (or the minimum age in your country), because we do not collect personal data at all.</p>
+
+    <h2>8. Data retention and deletion</h2>
+    <p>We hold no data about you, so there is nothing for us to delete. Data the app keeps on your device (settings, recent projects, signing keys, generated APKs in the app's storage, the cached Pro status) can be removed at any time by clearing the app's data or uninstalling the app. Your purchases stay linked to your Google account, so you can restore Pro with "Restore purchases" after reinstalling. APKs you saved to Downloads or shared elsewhere stay where you put them.</p>
+
+    <h2>9. Security</h2>
+    <p>Because your files never leave your device through the app, they are protected by your device's own security. The app stores its data in Android's app-private storage, which other apps cannot read.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If this policy changes, we will update the "Effective date" above and publish the new version at <a href="https://ahmetzturk.github.io/paste2app/privacy.html">https://ahmetzturk.github.io/paste2app/privacy.html</a>. Significant changes will also be mentioned in the app's release notes.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions about this policy or your privacy? Email us at <a href="mailto:ozturk_123@outlook.com">ozturk_123@outlook.com</a>.</p>
+    <p>Pocketbuild</p>
+  </section>
+
+  <!-- ============================ TÜRKÇE ============================ -->
+  <section class="policy" id="tr" lang="tr">
+    <h1>Gizlilik Politikası</h1>
+    <div class="meta">
+      <div><strong>Yürürlük tarihi:</strong> 1 Aralık 2026</div>
+      <div><strong>Uygulama:</strong> Paste2App (paket <code>com.pocketbuild.htmltoapk</code>)</div>
+      <div><strong>Geliştirici:</strong> Pocketbuild</div>
+      <div><strong>İletişim:</strong> <a href="mailto:ozturk_123@outlook.com">ozturk_123@outlook.com</a></div>
+    </div>
+    <p class="lead">Bu politika, Paste2App uygulamasının ("uygulama") bilgileri nasıl ele aldığını açıklar. Kısacası: <strong>hiçbir kişisel veriyi toplamıyor, saklamıyor, satmıyor ya da paylaşmıyoruz.</strong> Uygulamanın sunucusu, hesap sistemi, analiz aracı ve reklamı yoktur. Uygulamada yaptığınız her şey cihazınızda gerçekleşir. İsteğe bağlı satın almaları Google Play işler (bkz. bölüm 5).</p>
+
+    <h2>1. Özet</h2>
+    <table>
+      <tr><td>Tarafımızca toplanan kişisel veri</td><td>Yok</td></tr>
+      <tr><td>Tarafımızca üçüncü taraflarla paylaşılan veri</td><td>Yok</td></tr>
+      <tr><td>Hesap veya giriş</td><td>Yok</td></tr>
+      <tr><td>Reklam</td><td>Yok</td></tr>
+      <tr><td>Analiz veya hata raporlama SDK'sı</td><td>Yok</td></tr>
+      <tr><td>Dosyalarınızın işlendiği yer</td><td>Yalnızca cihazınız</td></tr>
+      <tr><td>Ödemeler</td><td>Google Play tarafından işlenir</td></tr>
+    </table>
+
+    <h2>2. Uygulama dosyalarınızla ne yapar?</h2>
+    <p>APK oluşturmak için bir kaynak seçersiniz: HTML dosyası, klasör, ZIP arşivi veya web sitesi adresi. Ayrıca fotoğraflarınızdan bir simge seçebilir, uygulama adı, paket adı ve sürüm gibi ayarları girebilirsiniz.</p>
+    <ul>
+      <li>Dosyalar Android'in sistem dosya seçicisiyle (Storage Access Framework), simge ise Android fotoğraf seçicisiyle açılır. Uygulama yalnızca sizin seçtiğiniz öğelere erişebilir; depolama alanınızın ya da galerinizin geri kalanını göremez.</li>
+      <li>Seçilen içerik <strong>cihazınızda</strong> okunur, paketlenir ve imzalanır. Ne bize ne de başka birine yüklenir.</li>
+      <li>Derleme ayarlarınız ve son projeleriniz, tekrar girmenize gerek kalmasın diye uygulamanın cihazınızdaki özel depolama alanına kaydedilebilir.</li>
+      <li><strong>Web sitesi modu:</strong> Uygulama yalnızca girdiğiniz adresi oluşturulan uygulamanın içine yazar. Oluşturucu o siteyi ziyaret etmez, indirmez veya analiz etmez.</li>
+    </ul>
+
+    <h2>3. İmza anahtarları</h2>
+    <p>Uygulama, oluşturduğunuz APK'ları imzalamak için bir imza anahtarı (keystore) oluşturur veya içe aktarır. Anahtar ve şifresi uygulamanın cihazınızdaki özel depolama alanında saklanır; bize asla gönderilmez. Yedek olarak dışa aktarırsanız yedek, sizin seçtiğiniz konuma kaydedilir; bu yedeği güvende tutmak sizin sorumluluğunuzdadır.</p>
+    <p>Uygulamayı kaldırmak veya verilerini temizlemek kayıtlı anahtarı siler. Yedeğiniz yoksa o anahtarla imzaladığınız uygulamaları artık güncelleyemezsiniz.</p>
+
+    <h2>4. İzinler</h2>
+    <ul>
+      <li><strong>Bilinmeyen uygulamaları yükleme (REQUEST_INSTALL_PACKAGES):</strong> Yalnızca "Kur"a dokunduğunuzda, az önce oluşturduğunuz APK'yı Android'in kurabilmesi için kullanılır. Android her seferinde onayınızı ister.</li>
+      <li><strong>Depolama, fotoğraf, konum, rehber, kamera veya mikrofon izni istenmez.</strong> Dosya ve fotoğraf erişimi yukarıda anlatılan sistem seçicileri üzerinden yapılır.</li>
+    </ul>
+
+    <h2>5. Google Play</h2>
+    <p>Uygulama Google Play üzerinden dağıtılır. Uygulamanın yüklenmesi, Google Play Faturalandırma ve Android paket yükleyicisi Google tarafından işletilir ve <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a>'na tabidir. Google, Google Play Console üzerinden bize toplu ve kimliğinizi belirtmeyen istatistikler (örneğin yükleme sayısı veya çökme oranı) sunabilir; bunları sizi tanımlamak için kullanmayız.</p>
+    <h3>Uygulama içi satın almalar ve abonelikler</h3>
+    <p>Paste2App Pro (aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma) ve isteğe bağlı "Geliştiriciye kahve ısmarla" bahşişi Google Play Faturalandırma üzerinden satılır.</p>
+    <ul>
+      <li><strong>Tüm ödemeleri Google Play işler.</strong> Ödeme yönteminizi Google Play'de girersiniz; Google bunu <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a> ve <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Hizmet Şartları</a> kapsamında işler. Kart veya diğer ödeme bilgilerinizi hiçbir zaman görmeyiz ve saklamayız.</li>
+      <li><strong>Uygulamaya ulaşan bilgi:</strong> Google Play, cihazınızda uygulamaya hangi ürünlere sahip olduğunuzu ve bunların etkin olup olmadığını bildirir, ayrıca bir satın alma jetonu (token) verir. Uygulama bunları yalnızca Pro'nun kilidini açmak, yeniden kurulumdan sonra geri yüklemek ve yeni satın almaları Google Play'e onaylamak için kullanır.</li>
+      <li><strong>Sunucu yok:</strong> Sunucumuz olmadığı için satın alma durumunuz ve jetonunuz bize gönderilmez. Uygulama Pro durumunuzu cihazınızdaki özel depolama alanında önbelleğe alır; böylece Pro internetsiz de çalışır ve uygulama fırsat buldukça durumu Google Play ile yeniden doğrular.</li>
+      <li><strong>İptal ve iade:</strong> Abonelikler, Google Play'den iptal edene kadar otomatik yenilenir (Play Store → Ödemeler ve abonelikler → Abonelikler). İade talepleri Google Play üzerinden yapılır.</li>
+    </ul>
+    <p>Veri işleme biçiminde herhangi bir değişiklik olmadan önce bu politikayı güncelleyeceğiz.</p>
+
+    <h2>6. Oluşturduğunuz uygulamalar</h2>
+    <p>Oluşturduğunuz uygulamalar size aittir. İçeriklerine, kimlerle paylaşılacaklarına ve ne yapacaklarına siz karar verirsiniz.</p>
+    <ul>
+      <li>Paste2App, oluşturduğunuz uygulamalara reklam, analiz, takip veya veri toplama kodu <strong>eklemez</strong>. Tek eklenen şey, oluşturulan uygulamanın açılış ekranındaki küçük "Made with Paste2App" satırıdır; Paste2App Pro kullanıcıları bu satırı kapatabilir.</li>
+      <li>Oluşturduğunuz uygulamalardan veya onları kullanan kişilerden bize hiçbir veri <strong>gelmez</strong>.</li>
+      <li>İçeriğiniz (ya da uygulamaya çevirdiğiniz web sitesi) veri topluyor, çevrim içi hizmetlere bağlanıyor veya üçüncü taraf kod yüklüyorsa bundan <strong>siz</strong> sorumlusunuz; gerektiğinde kendi gizlilik politikanızı sunmanız da buna dahildir. Web sitesi modunda, sitenin yaptıkları için o sitenin kendi gizlilik politikası geçerlidir.</li>
+      <li>Lütfen yalnızca kullanma hakkınız olan içerikleri paketleyin.</li>
+    </ul>
+
+    <h2>7. Çocuklar</h2>
+    <p>Uygulama genel amaçlı bir geliştirici aracıdır ve çocuklara yönelik değildir. Hiç kişisel veri toplamadığımız için 13 yaşın (veya ülkenizdeki asgari yaşın) altındaki çocuklar dahil kimseden bilerek kişisel veri toplamayız.</p>
+
+    <h2>8. Verilerin saklanması ve silinmesi</h2>
+    <p>Sizinle ilgili hiçbir veri tutmadığımız için silmemiz gereken bir şey de yoktur. Uygulamanın cihazınızda tuttuğu veriler (ayarlar, son projeler, imza anahtarları, uygulama depolamasındaki APK'lar, önbellekteki Pro durumu) uygulama verilerini temizleyerek veya uygulamayı kaldırarak istediğiniz an silinebilir. Satın almalarınız Google hesabınıza bağlı kalır; yeniden kurduktan sonra "Satın alımları geri yükle" ile Pro'yu geri alabilirsiniz. İndirilenler'e kaydettiğiniz ya da paylaştığınız APK'lar, koyduğunuz yerde kalır.</p>
+
+    <h2>9. Güvenlik</h2>
+    <p>Dosyalarınız uygulama aracılığıyla cihazınızdan hiç çıkmadığı için cihazınızın kendi güvenlik önlemleriyle korunur. Uygulama verilerini, diğer uygulamaların okuyamadığı Android uygulama-özel depolama alanında saklar.</p>
+
+    <h2>10. Politika değişiklikleri</h2>
+    <p>Bu politika değişirse yukarıdaki "Yürürlük tarihi"ni güncelleyip yeni sürümü <a href="https://ahmetzturk.github.io/paste2app/privacy.html">https://ahmetzturk.github.io/paste2app/privacy.html</a> adresinde yayınlarız. Önemli değişiklikleri ayrıca uygulamanın sürüm notlarında belirtiriz.</p>
+
+    <h2>11. İletişim</h2>
+    <p>Bu politika veya gizliliğinizle ilgili sorularınız için <a href="mailto:ozturk_123@outlook.com">ozturk_123@outlook.com</a> adresine e-posta gönderebilirsiniz.</p>
+    <p>Pocketbuild</p>
+  </section>
+
+  <footer>© 2026 Pocketbuild · Paste2App</footer>
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  var links = document.querySelectorAll('nav.lang a');
+  function pick() {
+    var h = (location.hash || '').replace('#', '').toLowerCase();
+    if (h === 'en' || h === 'tr') return h;
+    var nav = (navigator.language || 'en').toLowerCase();
+    return nav.indexOf('tr') === 0 ? 'tr' : 'en';
+  }
+  function show(lang) {
+    root.classList.add('js');
+    root.setAttribute('lang', lang);
+    document.querySelectorAll('section.policy').forEach(function (s) {
+      s.classList.toggle('active', s.id === lang);
+    });
+    links.forEach(function (a) {
+      a.setAttribute('aria-current', a.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+    document.title = lang === 'tr' ? 'Paste2App Gizlilik Politikası' : 'Paste2App Privacy Policy';
+  }
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var lang = a.getAttribute('data-lang');
+      history.replaceState(null, '', '#' + lang);
+      show(lang);
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener('hashchange', function () { show(pick()); });
+  show(pick());
+})();
+</script>
+</body>
+</html>
